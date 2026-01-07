@@ -143,11 +143,3 @@ npm run build
 1. **Backend not starting**: Ensure Python and pip are installed, run `npm run setup`
 2. **Model not loading**: Verify `plant_health_classifier.h5` is in the root directory
 3. **Analysis failing**: Check that the backend server is running on port 5000
-
----
-
-## Original Lovable Project Info
-
-**URL**: https://lovable.dev/projects/86b7e374-b0ca-41b0-94a4-45504c03fee4
-
-This project was built with Vite, TypeScript, React, shadcn-ui, and Tailwind CSS.
